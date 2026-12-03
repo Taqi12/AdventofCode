@@ -1,4 +1,4 @@
-with open("/content/sample_data/input.text") as f:
+with open("input.text") as f:
   program = f.read().strip()
 
 colors = "roygbv"
