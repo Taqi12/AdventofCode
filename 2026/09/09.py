@@ -2,7 +2,7 @@
 
 from ortools.sat.python import cp_model
 
-PATH = "/content/sample_data/input.txt"
+PATH = "input.txt"
 
 DIRS = [(-1, 0), (0, 1), (1, 0), (0, -1)]  # N, E, S, W
 SHAPE_DIRS = {'|': {0, 2}, '-': {1, 3}, 'F': {2, 1}, '7': {2, 3}, 'L': {0, 1}, 'J': {0, 3}}
