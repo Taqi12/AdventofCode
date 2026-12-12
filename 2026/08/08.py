@@ -2,7 +2,7 @@ import re
 import os
 from math import isqrt
 
-PATH = "/content/sample_data/input.txt"
+PATH = "input.txt"
 
 if not os.path.exists(PATH):
     raise FileNotFoundError(
