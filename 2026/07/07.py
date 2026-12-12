@@ -3,7 +3,7 @@ from fractions import Fraction
 import os
 import re
 
-DEFAULT_PATH = "/content/sample_data/input.txt"
+DEFAULT_PATH = "input.txt"
 
 
 def parse_constraints(path: str):
